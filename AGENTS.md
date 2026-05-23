@@ -36,7 +36,7 @@ Hooks live in `src/components/hooks/`; shared types in `src/types.ts`. Install s
 
 ## Pull Request Guidelines
 
-CI (@.github/workflows/ci.yml) runs `npx astro sync`, `npm run lint`, and `npm run build` on push/PR to `master`. Set `SUPABASE_URL` and `SUPABASE_KEY` as repository secrets. Commit-message convention is not yet established (no git history).
+CI (@.github/workflows/ci.yml) runs `npx astro sync`, `npm run lint`, and `npm run build` on push/PR to `main`. Set `SUPABASE_URL` and `SUPABASE_KEY` as repository secrets. Commit-message convention is not yet established (no git history).
 
 ## Architecture
 
